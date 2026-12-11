@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.3.9](https://github.com/bcit-tlu/sugar-suite/compare/v1.3.8...v1.3.9) (2026-12-11)
+
+
+### Bug Fixes
+
+* **checklist:** prevent empty @ markers from breaking accordions ([#129](https://github.com/bcit-tlu/sugar-suite/issues/129)) ([2fa9c7d](https://github.com/bcit-tlu/sugar-suite/commit/2fa9c7dab7d43b07224b6e2b65601ffbf3f700b6))
+* **knowledge-check:** grade special-character matches correctly ([#130](https://github.com/bcit-tlu/sugar-suite/issues/130)) ([f1ffd91](https://github.com/bcit-tlu/sugar-suite/commit/f1ffd917bfd800dc33f1cd61836a22aafe65758d))
+* migrate nginx-unprivileged base image and bump glob to 14 ([#126](https://github.com/bcit-tlu/sugar-suite/issues/126)) ([b2b21a9](https://github.com/bcit-tlu/sugar-suite/commit/b2b21a98d793f8725746e6cac95836ec2f734b58))
+
 ## [1.3.8](https://github.com/bcit-tlu/sugar-suite/compare/v1.3.7...v1.3.8) (2026-11-03)
 
 
